@@ -1,0 +1,46 @@
+[project]
+name = "financial-agent"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "chromadb>=0.5.0",
+    "fastapi>=0.115.6",
+    "httpx>=0.28.1",
+    "langchain>=0.3.14",
+    "langchain-community>=0.4.2",
+    "langchain-core>=0.3.29",
+    "langchain-groq>=1.1.3",
+    "langchain-openai>=0.3.0",
+    "langgraph>=0.4.0",
+    "langgraph-checkpoint-sqlite>=3.1.0",
+    "pydantic>=2.11.0",
+    "pydantic-settings>=2.9.0",
+    "pypd>=1.1.0",
+    "pypdf==4.2.0",
+    "pytest>=8.3.4",
+    "pytest-asyncio>=0.25.0",
+    "python-dotenv>=1.0.1",
+    "requests>=2.32.3",
+    "sentence-transformers==2.7.0",
+    "tenacity>=9.0.0",
+    "uvicorn[standard]>=0.34.0",
+    "yfinance>=0.2.51",
+    "torch",
+    "transformers",
+    "statsforecast",
+    "scikit-learn",
+    "scipy",
+    "passlib[bcrypt]",
+    "python-jose[cryptography]",
+    "slowapi",
+    "motor",
+    "pymongo",
+    "langgraph-checkpoint-mongodb",
+    "pandas>=2.3.3",
+    "numpy>=2.4.6",
+    "sqlalchemy>=2.0.50",
+    "lightgbm>=4.6.0",
+    "shap>=0.49.1",
+]
